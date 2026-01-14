@@ -1,0 +1,22 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
+import ProjectDetails from "./pages/ProjectDetails";
+import ModuleDetails from "./pages/ModuleDetails";
+import AiGenerate from "./pages/AiGenerate";
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/project/:id" element={<ProjectDetails />} />
+        <Route path="/module/:id" element={<ModuleDetails />} />
+        <Route path="/ai" element={<AiGenerate />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
